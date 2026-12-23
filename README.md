@@ -92,8 +92,7 @@ SQL скрипты/seed.sql
 ## 5. Структура корневых папок и файлов проекта
 
 ```
-AerodromeConfigApp
-  Приложение
+  Приложение (AerodromeConfigApp)
     Forms
       MainForm.cs
       ConfigItemListForm.cs
